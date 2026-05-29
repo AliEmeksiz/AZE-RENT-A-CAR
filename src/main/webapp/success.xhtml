@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="tr" xml:lang="tr">
+<head>
+    <meta charset="UTF-8"/>
+    <title>Ödeme Başarılı</title>
+    <link rel="stylesheet" href="theme.css?v=1"/>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            min-height: 100vh;
+            background: #f3f4f6;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #222;
+        }
+
+        .success-page {
+            width: 520px;
+            background: white;
+            box-shadow: 0 14px 35px rgba(0,0,0,0.18);
+            padding: 34px;
+            text-align: center;
+        }
+
+        .check-circle {
+            width: 76px;
+            height: 76px;
+            margin: 0 auto 18px;
+            border-radius: 50%;
+            background: #29a857;
+            color: white;
+            display: grid;
+            place-items: center;
+            font-size: 38px;
+            font-weight: bold;
+        }
+
+        h1 {
+            color: #29a857;
+            font-size: 30px;
+            margin-bottom: 8px;
+        }
+
+        .subtitle {
+            color: #666;
+            margin-bottom: 24px;
+            font-size: 15px;
+        }
+
+        .summary-box {
+            text-align: left;
+            border: 1px solid #e2e2e2;
+            background: #fafafa;
+            padding: 18px;
+            margin-bottom: 22px;
+        }
+
+        .summary-box h2 {
+            font-size: 20px;
+            margin-bottom: 14px;
+        }
+
+        .summary-line {
+            display: flex;
+            justify-content: space-between;
+            border-bottom: 1px solid #e5e5e5;
+            padding: 10px 0;
+            font-size: 14px;
+        }
+
+        .summary-line:last-child {
+            border-bottom: none;
+        }
+
+        .summary-line strong {
+            color: #333;
+        }
+
+        .info-text {
+            font-size: 12px;
+            color: #666;
+            line-height: 1.5;
+            background: #f7f9f8;
+            border-left: 3px solid #29a857;
+            padding: 10px;
+            text-align: left;
+            margin-bottom: 22px;
+        }
+
+        .button-row {
+            display: flex;
+            gap: 12px;
+        }
+
+        button {
+            flex: 1;
+            height: 42px;
+            border: none;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .home-btn {
+            background: #29a857;
+            color: white;
+        }
+
+        .track-btn {
+            background: #222;
+            color: white;
+        }
+
+        body.dark-theme .success-page {
+            background: #ffffff;
+            color: #222222;
+        }
+
+        body.dark-theme .success-page h2,
+        body.dark-theme .success-page p,
+        body.dark-theme .success-page span,
+        body.dark-theme .success-page strong {
+            color: #222222;
+        }
+
+        body.dark-theme .success-page .summary-line strong[style] {
+            color: #222222 !important;
+        }
+
+        body.dark-theme .success-page .subtitle,
+        body.dark-theme .success-page .info-text {
+            color: #555555;
+        }
+
+        body.dark-theme .success-page h1 {
+            color: #29a857;
+        }
+
+        body.dark-theme .summary-box,
+        body.dark-theme .info-text {
+            background: #ffffff;
+            border-color: #e2e2e2;
+        }
+
+        body.dark-theme .summary-line {
+            border-bottom-color: #e5e5e5;
+        }
+    </style>
+</head>
+<body>
+<button class="theme-toggle success-theme-toggle" type="button">Karanlik Tema</button>
+
+<div class="success-page">
+
+    <div class="check-circle">✓</div>
+
+    <h1>Ödeme Başarılı</h1>
+    <p class="subtitle">Kiralama ödemeniz başarıyla tamamlandı.</p>
+
+    <div class="summary-box">
+        <h2>Kiralama Özeti</h2>
+
+        <div class="summary-line">
+            <span>Seçilen Araç</span>
+            <strong id="carInfo">-</strong>
+        </div>
+
+        <div class="summary-line">
+            <span>Teslim Alma Tarihi</span>
+            <strong id="pickInfo">-</strong>
+        </div>
+
+        <div class="summary-line">
+            <span>İade Tarihi</span>
+            <strong id="returnInfo">-</strong>
+        </div>
+
+        <div class="summary-line">
+            <span>Kiralama Günü</span>
+            <strong id="daysInfo">0</strong>
+        </div>
+
+        <div class="summary-line">
+            <span>Durum</span>
+            <strong style="color:#29a857;">Onaylandı</strong>
+        </div>
+    </div>
+
+    <p class="info-text">
+        * A confirmation message has been created for this rental.<br/>
+        * Teslim alma sırasında kimliğinizi ve ehliyetinizi yanınızda bulundurun.<br/>
+        * Kiralama değişiklikleri için teslim saatinden önce RentaCar destek ekibiyle iletişime geçin.
+    </p>
+
+    <div class="button-row">
+        <button class="home-btn" onclick="window.location.href='cars.xhtml'">Ana Sayfaya Git</button>
+        <button class="track-btn" onclick="window.location.href='cars.xhtml'">Araçları Gör</button>
+    </div>
+
+</div>
+
+<script type="text/javascript">
+//<![CDATA[
+const params = new URLSearchParams(window.location.search);
+
+    document.getElementById("carInfo").innerText = params.get("car") || "-";
+    document.getElementById("pickInfo").innerText = params.get("pick") || "-";
+    document.getElementById("returnInfo").innerText = params.get("return") || "-";
+    document.getElementById("daysInfo").innerText = params.get("days") || "0";
+//]]>
+</script>
+<script type="text/javascript" src="theme.js?v=1"></script>
+
+</body>
+</html>

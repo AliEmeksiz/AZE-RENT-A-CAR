@@ -1,0 +1,577 @@
+.theme-toggle {
+    border: 1px solid rgba(37, 99, 235, 0.28);
+    background: #ffffff;
+    color: #1f2937;
+    width: 42px;
+    height: 42px;
+    padding: 0;
+    border-radius: 50%;
+    cursor: pointer;
+    display: inline-grid;
+    place-items: center;
+    flex: 0 0 auto;
+    box-shadow: 0 8px 20px rgba(15, 23, 42, 0.10);
+    transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.theme-toggle svg {
+    width: 20px;
+    height: 20px;
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.theme-toggle:hover {
+    transform: translateY(-1px);
+}
+
+.sidebar .theme-toggle {
+    width: 42px;
+    height: 42px;
+    margin: 16px auto 0;
+    background: rgba(255, 255, 255, 0.12);
+    color: #ffffff;
+    border-color: rgba(255, 255, 255, 0.24);
+    box-shadow: none;
+}
+
+.sidebar .logo .theme-toggle,
+.sidebar .sidebar-theme-toggle {
+    width: 34px;
+    height: 34px;
+    margin: 0 0 0 10px;
+    align-self: center;
+}
+
+.sidebar .logo .theme-toggle svg,
+.sidebar .sidebar-theme-toggle svg {
+    width: 17px;
+    height: 17px;
+}
+
+.page-links .theme-toggle,
+nav .theme-toggle {
+    box-shadow: none;
+}
+
+.login-top nav {
+    align-items: center;
+}
+
+.login-top nav .theme-toggle {
+    width: 42px;
+    height: 42px;
+    min-height: 42px;
+    padding: 0;
+    border-radius: 50%;
+}
+
+.success-theme-toggle {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    z-index: 20;
+}
+
+body.dark-theme {
+    background: #101827;
+    color: #e5edf7;
+}
+
+body.dark-theme .dashboard-container,
+body.dark-theme .main-content,
+body.dark-theme .booking-page,
+body.dark-theme .rental-page,
+body.dark-theme .popular-section,
+body.dark-theme .about-section,
+body.dark-theme .contact-section,
+body.dark-theme .car-list {
+    background: #101827;
+    color: #e5edf7;
+}
+
+body.dark-theme .sidebar {
+    background: linear-gradient(180deg, #07111f, #111827);
+}
+
+body.dark-theme .panel,
+body.dark-theme .stat-card,
+body.dark-theme .booking-card,
+body.dark-theme .current-card,
+body.dark-theme .payment-card,
+body.dark-theme .customer-card,
+body.dark-theme .reservation-stat-card,
+body.dark-theme .reservation-table-panel,
+body.dark-theme .reservation-detail-card,
+body.dark-theme .customer-stat-card,
+body.dark-theme .customers-list-panel,
+body.dark-theme .customer-profile-panel,
+body.dark-theme .report-card,
+body.dark-theme .report-panel,
+body.dark-theme .admin-car-card,
+body.dark-theme .success-page,
+body.dark-theme .login-box,
+body.dark-theme .filter-box,
+body.dark-theme .car-row {
+    background: #182235;
+    color: #e5edf7;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+}
+
+body.dark-theme h1,
+body.dark-theme h2,
+body.dark-theme h3,
+body.dark-theme strong,
+body.dark-theme .main-content h1,
+body.dark-theme .admin-car-info h3,
+body.dark-theme .vehicles-hero h1 {
+    color: #f8fafc;
+}
+
+body.dark-theme p,
+body.dark-theme span,
+body.dark-theme small,
+body.dark-theme label,
+body.dark-theme .page-header p,
+body.dark-theme .admin-car-info p,
+body.dark-theme .admin-car-info small,
+body.dark-theme .vehicles-hero p,
+body.dark-theme .car-desc,
+body.dark-theme .info-text {
+    color: #cbd5e1;
+}
+
+body.dark-theme input,
+body.dark-theme select,
+body.dark-theme textarea,
+body.dark-theme .vehicle-filters select,
+body.dark-theme .vehicle-filters input {
+    background: #0f172a;
+    color: #e5edf7;
+    border-color: #334155;
+}
+
+body.dark-theme input::placeholder,
+body.dark-theme textarea::placeholder {
+    color: #94a3b8;
+}
+
+body.dark-theme .cars-header,
+body.dark-theme .login-top {
+    background: rgba(15, 23, 42, 0.94);
+    color: #e5edf7;
+}
+
+body.dark-theme .cars-header a,
+body.dark-theme .login-top a,
+body.dark-theme nav a,
+body.dark-theme .page-links a {
+    color: #e5edf7;
+}
+
+body.dark-theme .rental-row,
+body.dark-theme .car-row,
+body.dark-theme .reservation-table td,
+body.dark-theme .reservation-table th,
+body.dark-theme .customer-row,
+body.dark-theme .history-item {
+    border-color: #263449;
+}
+
+body.dark-theme .rental-row:hover,
+body.dark-theme .car-row:hover,
+body.dark-theme .customer-row:hover {
+    background: #223047;
+}
+
+body.dark-theme .car-thumb,
+body.dark-theme .revenue-panel img,
+body.dark-theme .highlight-car,
+body.dark-theme .map-box {
+    background: #0f172a;
+}
+
+body.dark-theme .theme-toggle {
+    background: #2563eb;
+    color: #ffffff;
+    border-color: #60a5fa;
+}
+
+body.dark-theme [style*="color:#"],
+body.dark-theme [style*="color: #"],
+body.dark-theme [style*="color:black"],
+body.dark-theme [style*="color: black"] {
+    color: #e5edf7 !important;
+}
+
+body.dark-theme .status,
+body.dark-theme .vehicle-status,
+body.dark-theme .paid-text,
+body.dark-theme .positive,
+body.dark-theme .negative,
+body.dark-theme .error,
+body.dark-theme .error-message {
+    color: inherit;
+}
+
+body.dark-theme .status.confirmed,
+body.dark-theme .vehicle-status.available,
+body.dark-theme .paid-text,
+body.dark-theme .positive {
+    color: #86efac !important;
+}
+
+body.dark-theme .status.pending,
+body.dark-theme .vehicle-status.rented,
+body.dark-theme .vehicle-status.maintenance {
+    color: #facc15 !important;
+}
+
+body.dark-theme .status.cancelled,
+body.dark-theme .negative,
+body.dark-theme .error,
+body.dark-theme .error-message {
+    color: #fca5a5 !important;
+}
+
+body.dark-theme .customer-badge,
+body.dark-theme .status,
+body.dark-theme .vehicle-status {
+    background: rgba(255, 255, 255, 0.10);
+}
+
+body.dark-theme table,
+body.dark-theme td,
+body.dark-theme th,
+body.dark-theme .summary-line,
+body.dark-theme .date-row,
+body.dark-theme .status-row,
+body.dark-theme .payment-row,
+body.dark-theme .detail-list div,
+body.dark-theme .profile-info-grid div,
+body.dark-theme .detail-box {
+    color: #e5edf7;
+    border-color: #263449;
+}
+
+body.dark-theme .popular-card,
+body.dark-theme .about-card,
+body.dark-theme .contact-box,
+body.dark-theme .cars-header .logo,
+body.dark-theme .price-area,
+body.dark-theme .booking-card .customer-line,
+body.dark-theme .date-row strong,
+body.dark-theme .feature-grid div {
+    color: #e5edf7;
+}
+
+body.dark-theme .popular-card {
+    background: #f8fafc !important;
+    color: #12213a !important;
+    box-shadow: 0 16px 35px rgba(0, 0, 0, 0.32);
+}
+
+body.dark-theme .popular-section h2,
+body.dark-theme .about-section h2,
+body.dark-theme .contact-section h2,
+body.dark-theme .booking-card h2,
+body.dark-theme .booking-card h3 {
+    color: #f8fafc !important;
+}
+
+body.dark-theme .popular-card h3 {
+    color: #12213a;
+}
+
+body.dark-theme .car-row .car-info h2,
+body.dark-theme .admin-car-info h3,
+body.dark-theme #carName {
+    color: #111;
+}
+
+body.dark-theme .popular-card p,
+body.dark-theme .popular-card span,
+body.dark-theme .popular-card small {
+    color: #475467 !important;
+}
+
+body.dark-theme .popular-section > p,
+body.dark-theme .about-section p,
+body.dark-theme .contact-section p,
+body.dark-theme .car-info p,
+body.dark-theme .booking-card p,
+body.dark-theme .date-row span,
+body.dark-theme .feature-grid span {
+    color: #cbd5e1 !important;
+}
+
+body.dark-theme .popular-card button {
+    color: #ffffff !important;
+}
+
+body.dark-theme .popular-card img,
+body.dark-theme .booking-card img,
+body.dark-theme .small-img,
+body.dark-theme .big-img {
+    background-color: transparent;
+}
+
+body.dark-theme .admin-car-card {
+    background: #182235 !important;
+    color: #e5edf7;
+}
+
+body.dark-theme .admin-car-card .admin-car-info h3,
+body.dark-theme .admin-car-card .admin-car-price strong {
+    color: #f8fafc !important;
+}
+
+body.dark-theme .admin-car-card .admin-car-info p,
+body.dark-theme .admin-car-card .admin-car-info small {
+    color: #cbd5e1 !important;
+}
+
+body.dark-theme .admin-car-card .car-thumb {
+    background: #0f172a;
+}
+
+body.dark-theme .admin-car-card .details-btn {
+    background: #0f172a;
+    color: #e5edf7;
+}
+
+body.dark-theme .available-panel .car-list .car-row {
+    background: #182235 !important;
+    color: #e5edf7;
+}
+
+body.dark-theme .available-panel .car-list .car-row span,
+body.dark-theme .available-panel .car-list .car-row strong {
+    color: #e5edf7 !important;
+}
+
+body.dark-theme .reservations-page .reservation-table-panel,
+body.dark-theme .reservations-page .reservation-detail-card {
+    background: #182235 !important;
+    color: #e5edf7;
+}
+
+body.dark-theme .reservations-page .panel-top {
+    border-color: #263449;
+}
+
+body.dark-theme .reservations-page .panel-top h3,
+body.dark-theme .reservations-page .reservation-detail-card h2,
+body.dark-theme .reservations-page .reservation-detail-card h3,
+body.dark-theme .reservations-page .customer-cell strong,
+body.dark-theme .reservations-page .detail-list strong {
+    color: #f8fafc !important;
+}
+
+body.dark-theme .reservations-page .reservation-search,
+body.dark-theme .reservations-page .reservation-table th,
+body.dark-theme .reservations-page .highlight-car,
+body.dark-theme .reservations-page .detail-list div {
+    background: #0f172a !important;
+    color: #e5edf7;
+}
+
+body.dark-theme .reservations-page .reservation-search input {
+    color: #e5edf7;
+}
+
+body.dark-theme .reservations-page .reservation-search i,
+body.dark-theme .reservations-page .reservation-table th,
+body.dark-theme .reservations-page .reservation-table td,
+body.dark-theme .reservations-page .customer-cell small,
+body.dark-theme .reservations-page .reservation-detail-card p,
+body.dark-theme .reservations-page .detail-list span {
+    color: #cbd5e1 !important;
+}
+
+body.dark-theme .reservations-page .reservation-table td {
+    border-color: #263449;
+}
+
+body.dark-theme .reservations-page .table-avatar {
+    background: #223047;
+    color: #93c5fd !important;
+}
+
+body.dark-theme .customers-page .customer-stat-card,
+body.dark-theme .customers-page .customers-list-panel,
+body.dark-theme .customers-page .customer-profile-panel {
+    background: #182235 !important;
+    color: #e5edf7;
+}
+
+body.dark-theme .customers-page .panel-top,
+body.dark-theme .customers-page .profile-top {
+    border-color: #263449;
+}
+
+body.dark-theme .customers-page .panel-top h3,
+body.dark-theme .customers-page .customer-stat-card h2,
+body.dark-theme .customers-page .customer-main-info strong,
+body.dark-theme .customers-page .profile-top h2,
+body.dark-theme .customers-page .profile-info-grid strong,
+body.dark-theme .customers-page .rental-history-box h3,
+body.dark-theme .customers-page .history-item span {
+    color: #f8fafc !important;
+}
+
+body.dark-theme .customers-page .customer-stat-card p,
+body.dark-theme .customers-page .customer-main-info small,
+body.dark-theme .customers-page .profile-top p,
+body.dark-theme .customers-page .profile-info-grid span,
+body.dark-theme .customers-page .history-item small {
+    color: #cbd5e1 !important;
+}
+
+body.dark-theme .customers-page .reservation-search,
+body.dark-theme .customers-page .customer-row,
+body.dark-theme .customers-page .profile-info-grid div,
+body.dark-theme .customers-page .history-item {
+    background: #0f172a !important;
+    color: #e5edf7;
+}
+
+body.dark-theme .customers-page .customer-row:hover,
+body.dark-theme .customers-page .customer-row.active-customer {
+    background: #223047 !important;
+}
+
+body.dark-theme .customers-page .customer-avatar-box {
+    background: #223047;
+    color: #93c5fd !important;
+}
+
+body.dark-theme .customers-page .reservation-search input {
+    color: #e5edf7;
+}
+
+body.dark-theme .customers-page .reservation-search i {
+    color: #cbd5e1;
+}
+
+body.dark-theme .customers-page .customer-badge.good {
+    color: #86efac !important;
+}
+
+body.dark-theme .customers-page .customer-badge.normal {
+    color: #e5edf7 !important;
+}
+
+body.dark-theme .customers-page .customer-badge.risk {
+    color: #facc15 !important;
+}
+
+body.dark-theme .reports-page .insight-item {
+    background: #0f172a !important;
+    color: #e5edf7;
+}
+
+body.dark-theme .reports-page .insight-item strong {
+    color: #f8fafc !important;
+}
+
+body.dark-theme .reports-page .insight-item small {
+    color: #cbd5e1 !important;
+}
+
+body.dark-theme .reports-page .report-panel-header span,
+body.dark-theme .reports-page .vehicle-bar::after {
+    background: #0f172a;
+}
+
+body.dark-theme .booking-page .booking-card,
+body.dark-theme .booking-page .current-card,
+body.dark-theme .booking-page .summary-card,
+body.dark-theme .booking-page .payment-card {
+    background: #182235 !important;
+    color: #e5edf7;
+}
+
+body.dark-theme .booking-page .customer-line,
+body.dark-theme .booking-page .date-row,
+body.dark-theme .booking-page .summary-line,
+body.dark-theme .booking-page .payment-row,
+body.dark-theme .booking-page .status-row {
+    border-color: #263449;
+}
+
+body.dark-theme .booking-page h2,
+body.dark-theme .booking-page h3,
+body.dark-theme .booking-page #carName,
+body.dark-theme .booking-page strong,
+body.dark-theme .booking-page .summary-line.total strong {
+    color: #f8fafc !important;
+}
+
+body.dark-theme .booking-page p,
+body.dark-theme .booking-page span,
+body.dark-theme .booking-page label,
+body.dark-theme .booking-page .car-desc,
+body.dark-theme .booking-page .info-text,
+body.dark-theme .booking-page .feature-grid span {
+    color: #cbd5e1 !important;
+}
+
+body.dark-theme .booking-page .feature-grid div,
+body.dark-theme .booking-page input,
+body.dark-theme .booking-page select {
+    background: #0f172a !important;
+    color: #e5edf7;
+    border-color: #334155;
+}
+
+body.dark-theme .booking-page .status-row strong,
+body.dark-theme .booking-page #availableInfo {
+    color: #86efac !important;
+}
+
+body.dark-theme .booking-page .info-text {
+    background: #0f172a !important;
+    color: #cbd5e1 !important;
+    border-left-color: #86efac;
+}
+
+body.dark-theme .rental-page .right-area .info-card {
+    background: #182235 !important;
+    color: #e5edf7;
+    border-color: #263449;
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
+}
+
+body.dark-theme .rental-page .right-area .info-card h2,
+body.dark-theme .rental-page .right-area .info-card strong {
+    color: #f8fafc !important;
+}
+
+body.dark-theme .rental-page .right-area .info-card p {
+    color: #cbd5e1 !important;
+    border-color: #263449;
+}
+
+body.dark-theme .rental-page .right-area .info-card span {
+    color: #e5edf7 !important;
+}
+
+body.dark-theme .rental-page .right-area .info-card .green {
+    color: #86efac !important;
+}
+
+body.dark-theme .car-row .car-info p {
+    color: #555 !important;
+}
+
+body.dark-theme .price-area strong {
+    color: #f8fafc !important;
+}
+
+body.dark-theme .search-hero + .car-list .price-area strong {
+    color: #111827 !important;
+}

@@ -1,0 +1,235 @@
+<html xmlns="http://www.w3.org/1999/xhtml" lang="tr" xml:lang="tr">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Araç Yönetimi</title>
+    <link rel="stylesheet" href="style.css?v=3"/>
+    <link rel="stylesheet" href="reservations.css?v=3"/>
+    <link rel="stylesheet" href="vehicles.css?v=7"/>
+    <link rel="stylesheet" href="theme.css?v=1"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&amp;display=swap" rel="stylesheet"/>
+</head>
+<body>
+<div class="dashboard-container">
+    <div class="sidebar">
+        <div class="logo">
+            <img src="image/logo.png" class="logo-img" alt="RentaCar Logo"/>
+            <span>RentaCar</span>
+            <button class="theme-toggle sidebar-theme-toggle" type="button">Karanlik Tema</button>
+        </div>
+
+        <div class="menu">
+            <a href="admin.xhtml"><i class="fa-solid fa-gauge-high"></i>Panel</a>
+            <a href="admin.xhtml"><i class ="fa-regular fa-calendar-check"></i>Rezervasyonlar</a>
+            <a class="active" href="vehicles.xhtml"><i class="fa-solid fa-car-side"></i>Araçlar </a>
+            <a href="admin.xhtml"><i class="fa-solid fa-users"></i>Müşteriler</a>
+            <a href="admin.xhtml"><i class="fa-solid fa-chart-column"></i>Raporlar</a>
+            <a href="cars.xhtml"><i class="fa-solid fa-house"></i>Siteye Dön</a>
+        </div>
+
+    </div>
+
+    <div class="main-content">
+        <div id="vehiclesSection" class="vehicles-page vehicles-visible-section">
+            <div class="vehicles-hero">
+                <div>
+                    <h1>Araç Yönetimi</h1>
+                    <p>Müsait araçları, fiyatları, durumları ve kiralama koşullarını yönetin.</p>
+                </div>
+
+                <button class="add-reservation-btn">
+                    <i class="fa-solid fa-plus"></i>
+                    Araç Ekle
+                </button>
+
+                <div class="vehicle-filters">
+                    <select id="locationFilter">
+                        <option value="">Tüm Konumlar</option>
+                        <option value="İstanbul">İstanbul</option>
+                        <option value="Ankara">Ankara</option>
+                        <option value="Malatya">Malatya</option>
+                    </select>
+
+                    <select id="typeFilter">
+                        <option value="">Tüm Araç Tipleri</option>
+                        <option value="Sedan">Sedan</option>
+                        <option value="SUV">SUV</option>
+                        <option value="Hatchback">Hatchback</option>
+                    </select>
+
+                    <select id="statusFilter">
+                        <option value="">Durum</option>
+                        <option value="Müsait">Müsait</option>
+                        <option value="Kirada">Kirada</option>
+                        <option value="Bakımda">Bakımda</option>
+                    </select>
+
+                    <input id="vehicleSearch" type="text" placeholder="Araç ara..."/>
+                </div>
+            </div>
+
+            <div id="adminCarList" class="admin-car-list">
+                <div class="admin-car-card" data-location="İstanbul" data-type="Sedan" data-status="Kirada">
+                    <img class="car-thumb" src="image/bmw-3-series.png" alt="BMW 3 Series"/>
+
+                    <div class="admin-car-info">
+                        <h3>BMW 3 Series</h3>
+                        <p>2024 Model, Sedan</p>
+                        <small>Plaka: 34 BMW 330 · İstanbul · Sedan</small>
+                    </div>
+
+                    <div class="admin-car-price">
+                        <strong>$120.00/gün</strong>
+                        <span class="vehicle-status rented">Kirada</span>
+                    </div>
+
+                    <img class="car-big-img" src="image/bmw-3-series.png" alt="BMW 3 Series"/>
+
+                    <div class="vehicle-actions">
+                        <button class="edit-btn">Düzenle</button>
+                        <button class="details-btn">Detaylar</button>
+                    </div>
+                </div>
+
+                <div class="admin-car-card" data-location="Ankara" data-type="Sedan" data-status="Müsait">
+                    <img class="car-thumb" src="image/audi-a4.png" alt="Audi A4"/>
+
+                    <div class="admin-car-info">
+                        <h3>Audi A4</h3>
+                        <p>2023 Model, Sedan</p>
+                        <small>Plaka: 06 AUD 404 · Ankara · Sedan</small>
+                    </div>
+
+                    <div class="admin-car-price">
+                        <strong>$70.00/gün</strong>
+                        <span class="vehicle-status available">Müsait</span>
+                    </div>
+
+                    <img class="car-big-img" src="image/audi-a4.png" alt="Audi A4"/>
+
+                    <div class="vehicle-actions">
+                        <button class="edit-btn">Düzenle</button>
+                        <button class="details-btn">Detaylar</button>
+                    </div>
+                </div>
+
+                <div class="admin-car-card" data-location="İstanbul" data-type="Sedan" data-status="Müsait">
+                    <img class="car-thumb" src="image/toyota-2.png" alt="Toyota Corolla"/>
+
+                    <div class="admin-car-info">
+                        <h3>Toyota Corolla</h3>
+                        <p>2022 Model, Sedan</p>
+                        <small>Plaka: 34 TYC 202 · İstanbul · Sedan</small>
+                    </div>
+
+                    <div class="admin-car-price">
+                        <strong>$45.00/gün</strong>
+                        <span class="vehicle-status available">Müsait</span>
+                    </div>
+
+                    <img class="car-big-img" src="image/toyota-2.png" alt="Toyota Corolla"/>
+
+                    <div class="vehicle-actions">
+                        <button class="edit-btn">Düzenle</button>
+                        <button class="details-btn">Detaylar</button>
+                    </div>
+                </div>
+
+                <div class="admin-car-card" data-location="İstanbul" data-type="SUV" data-status="Kirada">
+                    <img class="car-thumb" src="image/car.png" alt="Mercedes EQA"/>
+
+                    <div class="admin-car-info">
+                        <h3>Mercedes EQA</h3>
+                        <p>2024 Model, SUV</p>
+                        <small>Plaka: 34 EQA 700 · İstanbul · SUV</small>
+                    </div>
+
+                    <div class="admin-car-price">
+                        <strong>$95.00/gün</strong>
+                        <span class="vehicle-status rented">Kirada</span>
+                    </div>
+
+                    <img class="car-big-img" src="image/car.png" alt="Mercedes EQA"/>
+
+                    <div class="vehicle-actions">
+                        <button class="edit-btn">Düzenle</button>
+                        <button class="details-btn">Detaylar</button>
+                    </div>
+                </div>
+
+                <div class="admin-car-card" data-location="İstanbul" data-type="Hatchback" data-status="Kirada">
+                    <img class="car-thumb" src="image/wolkswagen-golf.png" alt="Volkswagen Golf"/>
+
+                    <div class="admin-car-info">
+                        <h3>Volkswagen Golf</h3>
+                        <p>2023 Model, Hatchback</p>
+                        <small>Plaka: 34 AZE 104 · İstanbul · Hatchback</small>
+                    </div>
+
+                    <div class="admin-car-price">
+                        <strong>$50.00/gün</strong>
+                        <span class="vehicle-status rented">Kirada</span>
+                    </div>
+
+                    <img class="car-big-img" src="image/wolkswagen-golf.png" alt="Volkswagen Golf"/>
+
+                    <div class="vehicle-actions">
+                        <button class="edit-btn">Düzenle</button>
+                        <button class="details-btn">Detaylar</button>
+                    </div>
+                </div>
+
+                <div class="admin-car-card" data-location="İstanbul" data-type="Hatchback" data-status="Müsait">
+                    <img class="car-thumb" src="image/renault-clio.png" alt="Renault Clio"/>
+
+                    <div class="admin-car-info">
+                        <h3>Renault Clio</h3>
+                        <p>2022 Model, Hatchback</p>
+                        <small>Plaka: 34 RNO 060 · İstanbul · Hatchback</small>
+                    </div>
+
+                    <div class="admin-car-price">
+                        <strong>$60.00/gün</strong>
+                        <span class="vehicle-status available">Müsait</span>
+                    </div>
+
+                    <img class="car-big-img" src="image/renault-clio.png" alt="Renault Clio"/>
+
+                    <div class="vehicle-actions">
+                        <button class="edit-btn">Düzenle</button>
+                        <button class="details-btn">Detaylar</button>
+                    </div>
+                </div>
+
+                <div class="admin-car-card" data-location="Malatya" data-type="Sedan" data-status="Müsait">
+                    <img class="car-thumb" src="image/bmw-3-series.png" alt="BMW 3 Series"/>
+
+                    <div class="admin-car-info">
+                        <h3>BMW 3 Series</h3>
+                        <p>2024 Model, Sedan</p>
+                        <small>Plaka: 44 BMW 330 · Malatya · Sedan</small>
+                    </div>
+
+                    <div class="admin-car-price">
+                        <strong>$120.00/gün</strong>
+                        <span class="vehicle-status available">Müsait</span>
+                    </div>
+
+                    <img class="car-big-img" src="image/bmw-3-series.png" alt="BMW 3 Series"/>
+
+                    <div class="vehicle-actions">
+                        <button class="edit-btn">Düzenle</button>
+                        <button class="details-btn">Detaylar</button>
+                    </div>
+                </div>
+
+                <div id="vehicleNoResults" class="vehicle-no-results">Filtreye uygun araç bulunamadı.</div>
+            </div>
+        </div>
+    </div>
+</div>
+<script type="text/javascript" src="vehicles.js?v=2"></script>
+<script type="text/javascript" src="theme.js?v=1"></script>
+</body>
+</html>

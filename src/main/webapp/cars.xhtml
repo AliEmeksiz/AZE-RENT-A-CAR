@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="tr" xml:lang="tr">
+<head>
+    <meta charset="UTF-8"/>
+    <title>Araçlarımız - Aze Rentacar</title>
+    <link rel="stylesheet" href="cars.css"/>
+    <link rel="stylesheet" href="theme.css?v=1"/>
+</head>
+<body>
+
+<header class="cars-header">
+    <div class="logo">
+        <img src="image/logo.png"/>
+        <div>
+            <strong>AZE RENTACAR</strong>
+            <small>Kurumsal Araç Kiralama</small>
+        </div>
+    </div>
+
+    <nav>
+<button class="theme-toggle" type="button">Karanlik Tema</button>
+         <a href="cars.xhtml">Ana Sayfa</a>
+<a href="cars.xhtml">Araçlarımız</a>
+<a href="user.xhtml#aboutSection">Hakkımızda</a>
+<a href="user.xhtml#contactSection">İletişim</a>
+<a href="admin.xhtml">Yönetim</a>
+    </nav>
+</header>
+
+<section class="search-hero">
+    <div class="overlay">
+        <h1>Size Uygun Aracı Bulun</h1>
+        <p>Arama Filtresi</p>
+
+        <div class="filter-box">
+            <select id="locationFilter">
+                <option>Teslim Alma Konumu</option>
+                <option>İstanbul</option>
+                <option>Ankara</option>
+                <option>İzmir</option>
+            </select>
+
+            <input id="pickupDateFilter" type="date"/>
+
+            <input id="returnDateFilter" type="date"/>
+
+            <select id="typeFilter">
+                <option>Araç Tipi</option>
+                <option>Sedan</option>
+                <option>SUV</option>
+                <option>Hatchback</option>
+            </select>
+
+            <select id="priceFilter">
+                <option>Fiyat Aralığı</option>
+                <option>$50 - $80</option>
+                <option>$80 - $120</option>
+                <option>$120+</option>
+            </select>
+
+            <button id="filterButton" type="button">Filtrele</button>
+        </div>
+    </div>
+</section>
+
+<section class="car-list">
+
+    <div class="car-row" data-location="İstanbul" data-type="Hatchback" data-price="50">
+        <img class="small-img" src="image/golf2.jpg"/>
+
+        <div class="car-info">
+            <h2>Volkswagen Golf</h2>
+            <p>Pendik, 5 gün</p>
+            <p>Otomatik, 4 Koltuk</p>
+        </div>
+
+        <div class="price-area">
+            <strong>$50/gün</strong>
+            <button onclick="bookCar('Volkswagen Golf')">Hemen Rezerve Et</button>
+        </div>
+
+        <img class="big-img" src="image/wolkswagen-golf.png"/>
+    </div>
+
+    <div class="car-row" data-location="İstanbul" data-type="SUV" data-price="95">
+        <img class="small-img" src="image/eqa-2.png"/>
+
+        <div class="car-info">
+            <h2>Mercedes EQA</h2>
+            <p>Pendik, 5 gün</p>
+            <p>Otomatik, 4 Koltuk</p>
+        </div>
+
+        <div class="price-area">
+            <strong>$95/gün</strong>
+            <button onclick="bookCar('Mercedes EQA')">Hemen Rezerve Et</button>
+        </div>
+
+        <img class="big-img" src="image/car.png"/>
+    </div>
+
+    <div class="car-row" data-location="İstanbul" data-type="Sedan" data-price="120">
+        <img class="small-img" src="image/bmw-2.png"/>
+
+        <div class="car-info">
+            <h2>BMW 3</h2>
+            <p>Kadıköy, 3 gün</p>
+            <p>Otomatik, 5 Koltuk</p>
+        </div>
+
+        <div class="price-area">
+            <strong>$120/gün</strong>
+            <button onclick="bookCar('BMW 3')">Hemen Rezerve Et</button>
+        </div>
+
+        <img class="big-img" src="image/bmw-3-series.png"/>
+    </div>
+    <div class="car-row" data-location="İstanbul" data-type="Sedan" data-price="70">
+    <img class="small-img" src="image/toyota-4.png"/>
+
+    <div class="car-info">
+        <h2>Toyota Corolla</h2>
+        <p>Maltepe, 4 gün</p>
+        <p>Otomatik, 5 Koltuk</p>
+    </div>
+
+    <div class="price-area">
+        <strong>$70/gün</strong>
+        <button onclick="bookCar('Toyota Corolla')">Hemen Rezerve Et</button>
+    </div>
+
+    <img class="big-img" src="image/toyota-2.png"/>
+</div>
+
+<div class="car-row" data-location="İstanbul" data-type="Hatchback" data-price="60">
+    <img class="small-img" src="image/renault-clio.png"/>
+
+    <div class="car-info">
+        <h2>Renault Clio</h2>
+        <p>Üsküdar, 2 gün</p>
+        <p>Manuel, 5 Koltuk</p>
+    </div>
+
+    <div class="price-area">
+        <strong>$60/gün</strong>
+        <button onclick="bookCar('Renault Clio')">Hemen Rezerve Et</button>
+    </div>
+
+    <img class="big-img" src="image/renault-3.png"/>
+</div>
+
+<div class="car-row" data-location="Ankara" data-type="Sedan" data-price="110">
+    <img class="small-img" src="image/audi-a4.png"/>
+
+    <div class="car-info">
+        <h2>Audi A4</h2>
+        <p>Kartal, 3 gün</p>
+        <p>Otomatik, 5 Koltuk</p>
+    </div>
+
+    <div class="price-area">
+        <strong>$110/gün</strong>
+        <button onclick="bookCar('Audi A4')">Hemen Rezerve Et</button>
+    </div>
+
+    <img class="big-img" src="image/audi-a4-3.png"/>
+</div>
+
+<p id="emptyFilterMessage" style="display:none; text-align:center; padding:30px; font-weight:700;">
+    Seçilen filtrelere uygun araç bulunamadı.
+</p>
+
+</section>
+
+<script type="text/javascript" src="cars.js?v=3"></script>
+<script type="text/javascript" src="theme.js?v=1"></script>
+</body>
+</html>
